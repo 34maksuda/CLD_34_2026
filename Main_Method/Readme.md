@@ -3,7 +3,6 @@
 **ICSME 2026 Submission — Reproducibility Guide**
 
 ---
-
 ## Overview
 
 This repository contains the implementation of a three-class credential leakage detection framework that distinguishes between:
