@@ -21,9 +21,7 @@ The model combines a **Character-level CNN** with **CodeBERT** embeddings via a 
 ## Requirements
 
 ### Hardware
-- GPU with at least **16GB VRAM** recommended (tested on NVIDIA A100)
-- Minimum **32GB RAM**
-- ~**20GB disk space** for model checkpoints and outputs
+- GPU with at least **16GB VRAM** recommended (tested on NVIDIA L40S 46GB)
 
 ### Software
 
@@ -40,12 +38,7 @@ pip install numpy==1.24.3
 pip install tqdm==4.66.1
 pip install matplotlib==3.7.2
 pip install seaborn==0.12.2
-```
-
-Or install all at once:
-
-```bash
-pip install -r requirements.txt
+install -r requirements.txt
 ```
 
 ---
@@ -103,23 +96,6 @@ VAL_CSV_PATH   = '/your/path/to/val.csv'
 TEST_CSV_PATH  = '/your/path/to/test.csv'
 OUTPUT_DIR     = '/your/path/to/output/directory'
 ```
-
-### Step 2 — Run
-
-```bash
-python train_cross_language_rq1_FIXED_v3_with_per_class_mcc_FIXED_SPLITS_SAFE.py
-```
-
-### Step 3 — Expected Runtime
-
-| Hardware | Approximate Time per Seed | Total (4 Seeds) |
-|----------|--------------------------|-----------------|
-| A100 40GB | ~45–60 min | ~3–4 hours |
-| V100 32GB | ~75–90 min | ~5–6 hours |
-| RTX 3090 | ~90–120 min | ~6–8 hours |
-
----
-
 ## Model Configuration
 
 All hyperparameters are fixed in the script. No tuning required for reproduction.
@@ -182,23 +158,6 @@ Output_CLD_main_method_FIXED_SPLITS/
 └── confusion_matrices_seed123/
     └── ...
 ```
-
-### Prediction CSV Format
-
-Each `test_predictions_seed{N}.csv` file has the following columns:
-
-| Column | Description |
-|--------|-------------|
-| `code_snippet` | Original code |
-| `language` | Programming language |
-| `true_label` | Ground truth (0/1/2) |
-| `predicted_label` | Model prediction (0/1/2) |
-| `prob_no_leak` | Softmax probability for class 0 |
-| `prob_genuine_leak` | Softmax probability for class 1 |
-| `prob_placeholder_weak_leak` | Softmax probability for class 2 |
-| `correct` | True/False |
-
----
 
 ## Evaluation Metrics
 
