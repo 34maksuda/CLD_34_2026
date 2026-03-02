@@ -35,8 +35,8 @@ from sklearn.metrics import (precision_score, recall_score, f1_score, matthews_c
 
 # ==================== CONFIGURATION ====================
 SEED = 42
-DATA_CSV_PATH   = '/umbc/rs/pi_leizhang/users/mstmakb1/CLD/CCLD_Final/Dataset/RC_CCLD_dataset(ICSME-2026).csv'
-OUTPUT_BASE_DIR = '/umbc/rs/pi_leizhang/users/mstmakb1/CLD/CCLD_Final/ICSME_LOLO/F_Outputs'
+DATA_CSV_PATH   = '/data/CLD/CCLD_Final/Dataset/RC_CCLD_dataset(ICSME-2026).csv'
+OUTPUT_BASE_DIR = '/data/CLD/CCLD_Final/ICSME_LOLO/F_Outputs'
 
 # Model hyperparameters
 CHAR_MAX_LENGTH     = 800
