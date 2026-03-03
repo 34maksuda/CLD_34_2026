@@ -42,5 +42,5 @@ python ablation_study_seed42_fixed.py
 
 All 6 variants run sequentially. 
 
-}
+
 ```
