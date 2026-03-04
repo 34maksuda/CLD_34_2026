@@ -199,22 +199,6 @@ Results reported in the paper are **mean ± std across 4 seeds** [42, 123, 456, 
 
 ---
 
-## Citation
-
-If you use this code or dataset, please cite:
-
-```
-@inproceedings{credential2026icsme,
-  title     = {Separating Secrets from Placeholders: A Hybrid CNN-CodeBERT Framework 
-               for Multi-Class Credential Leakage Detection},
-  booktitle = {Proceedings of the IEEE International Conference on Software Maintenance 
-               and Evolution (ICSME)},
-  year      = {2026}
-}
-```
-
----
-
 ## Contact
 
 For questions about the dataset, annotation process, or experimental setup, please open an issue in this repository.
