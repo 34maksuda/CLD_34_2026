@@ -1,7 +1,7 @@
 
 # Dataset
 
-**ICSME 2026 — Credential Leakage Detection Dataset**
+**Credential Leakage Detection Dataset**
 
 ---
 
