@@ -1,9 +1,5 @@
 # Separating Secrets from Placeholders: A Hybrid CNN-CodeBERT Framework for Three-Class Credential Leakage Detection
 
-**ICSME 2026**
-
----
-
 ## Overview
 
 This repository contains the code and dataset for our 3-class credential leakage detection framework, which distinguishes between:
