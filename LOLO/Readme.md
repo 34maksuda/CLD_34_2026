@@ -1,9 +1,5 @@
 # Leave-One-Language-Out (LOLO) Cross-Validation
 
-**ICSME 2026 — Generalizability Evaluation**
-
----
-
 ## Overview
 
 This script evaluates the generalizability of the credential detection model using **Leave-One-Language-Out (LOLO)** cross-validation. In each run, the model is trained on 9 programming languages and tested on the 1 held-out language — with no samples from the test language seen during training.
