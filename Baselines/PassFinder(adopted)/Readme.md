@@ -1,6 +1,6 @@
 # PassFinder Baseline
 
-**ICSME 2026 — Baseline Comparison**
+**Baseline Comparison**
 
 Adapted from PassFinder (Liu et al.) for snippet-level 3-class credential detection.
 
