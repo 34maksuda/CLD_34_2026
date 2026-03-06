@@ -74,7 +74,3 @@ outputs/keysentinel/
     └── ...
 ```
 
----
-  year      = {2026}
-}
-```
