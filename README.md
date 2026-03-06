@@ -1,4 +1,4 @@
-# Separating Secrets from Placeholders: A Hybrid CNN-CodeBERT Framework for Multi-Class Credential Leakage Detection
+# Separating Secrets from Placeholders: A Hybrid CNN-CodeBERT Framework for Three-Class Credential Leakage Detection
 
 **ICSME 2026**
 
@@ -11,6 +11,18 @@ This repository contains the code and dataset for our 3-class credential leakage
 - **Class 0:** No Leak
 - **Class 1:** Genuine Leak
 - **Class 2:** Placeholder/Weak Leak
+
+---
+
+## Recommended Experiment Order
+
+1. **`main_method/`** — Train and evaluate the proposed hybrid model (4 seeds). This is the primary experiment.
+2. **`ablation/`** — Run ablation study to evaluate each architectural component (seed 42 only). Requires the same train/val/test splits as the main method.
+3. **`lolo/`** — Run Leave-One-Language-Out cross-validation using the full dataset. Run once per language (10 runs total).
+4. **`baselines/keysentinel/`** — Run KEYSENTINEL baseline. Use `--config fair` for the results reported in the paper.
+5. **`baselines/passfinder/`** — Run PassFinder baseline.
+
+All experiments are independent and can be run in any order. The recommended order above follows the paper's research questions (RQ1 → RQ5).
 
 ---
 
@@ -47,7 +59,6 @@ This repository contains the code and dataset for our 3-class credential leakage
 Each folder contains its own `README.md` with setup and run instructions.
 
 ---
-
 
 ## Acknowledgements
 
