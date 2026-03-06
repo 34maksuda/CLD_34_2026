@@ -1,6 +1,6 @@
 # Ablation Study
 
-**ICSME 2026 — Architectural Contribution Analysis**
+**Architectural Contribution Analysis**
 
 6 model variants on fixed train/val/test splits. Single seed (42).
 
