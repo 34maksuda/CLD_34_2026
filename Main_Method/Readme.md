@@ -37,7 +37,6 @@ pip install numpy==1.24.3
 pip install tqdm==4.66.1
 pip install matplotlib==3.7.2
 pip install seaborn==0.12.2
-install -r requirements.txt
 ```
 
 ---
