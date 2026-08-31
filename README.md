@@ -63,7 +63,8 @@ If you find this work useful, please cite our paper:
   author={Baby, Maksuda Bilkis and Shah, Khushika and Liang, Naiyue and Zhang, Lei},
   journal={arXiv preprint arXiv:2605.31520},
   year={2026}
-}
+} ```
+
 ## Acknowledgements
 
 Parts of the writing and implementation in this prototype were developed with assistance from Large Language Models (LLMs). These tools were used solely as helpers for tasks such as brainstorming, drafting code snippets, and refining text. All core ideas, research design, experimental decisions, and contributions in this work originate from the author(s). All code and experiments were executed, inspected, and validated by the author(s). Any errors or omissions remain the responsibility of the author(s).
