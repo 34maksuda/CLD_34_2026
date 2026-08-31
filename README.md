@@ -57,13 +57,16 @@ Each folder contains its own `README.md` with setup and run instructions.
 ---
 If you find this work useful, please cite our paper:
 
+If you find this work useful, please cite our paper:
+
 ```bibtex
 @article{baby2026separating,
   title={Separating Secrets from Placeholders: A Hybrid CNN-CodeBERT Framework for Three-Class Credential Leakage Detection},
   author={Baby, Maksuda Bilkis and Shah, Khushika and Liang, Naiyue and Zhang, Lei},
   journal={arXiv preprint arXiv:2605.31520},
   year={2026}
-} ```
+}
+```
 
 ## Acknowledgements
 
